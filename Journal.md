@@ -57,8 +57,57 @@ Instead of boring normal jumps, your gravity becomes lower for the stage and the
 
 One of these pieces of furniture isnt very stable, it may fall
 
-### New feature to Stage 7: Crossy Highway
+### New feature to Stage 7: Cars Chaos
 
 <img width="915" height="549" alt="image" src="https://github.com/user-attachments/assets/e23cd7d7-592b-4e81-82f1-6a334d355f9b" />
 
 Theres an oil spill which makes u trip over for a few seconds, jumping over the cars is a smarter move
+
+### Hackatime hours: 4h 20m
+---
+
+## 30/11/2026
+Entry 3  
+New Stages
+
+### Stage 7: Cars Chaos
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/d8285458-2ac9-42f7-98fb-35c4bcf455c7" />
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/7b3ec562-b7ae-44a5-9061-528b257dafee" />
+
+Changed to single mesh car models, detailed models are hard to tween 😭
+Completed the other side, now cars zoom by and u have to avoid getting hit by them.
+
+### Stage 8: Hardware stuff (don't have a name yet)
+
+<img width="923" height="579" alt="image" src="https://github.com/user-attachments/assets/60f4bc2e-94fe-413c-984a-362435254ea1" />
+
+Comically large resistor was very much needed. The LEDs light up btw.
+
+### Stage 9: Color Blindness test 💀
+
+<img width="874" height="478" alt="image" src="https://github.com/user-attachments/assets/50265d01-ab09-4725-885d-345ba5d5400a" />
+
+Simple stage nothing special.
+
+### Stage 10: VOLCANIC RIFT 🔥🔥 
+
+<img width="930" height="603" alt="image" src="https://github.com/user-attachments/assets/df141d5f-212f-4a2e-a0bc-863de49068f4" />
+
+Lava tide rises and falls, have to make it across without getting burnt.
+
+### Stage 11: Timed Button stage
+
+<img width="716" height="575" alt="image" src="https://github.com/user-attachments/assets/ec664b4e-c09d-40e4-95f4-cc651e8d11c3" />
+
+You click the button and try to reach the next stage within 11 seconds
+
+### Stage 11: Midnight forest
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/29c22601-809a-41d3-a7b0-81fcca28e499" />
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/a015a751-6238-4cdd-8683-8556883aa336" />
+
+You are given a flashlight and have to make it across a forest lined with a bunch of beartraps at a new moon midnight
+
+### Hackatime hours: 8h 34m
+
